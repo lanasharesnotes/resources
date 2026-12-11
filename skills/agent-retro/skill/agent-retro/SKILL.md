@@ -1,6 +1,6 @@
 ---
 name: agent-retro
-description: Run a project retro. Look back over the whole conversation, report 0-4 evidenced patterns about how the user prompted, how the agent communicated and decided, and where work was redone; write a retro doc with a per-prompt chart; and save user-confirmed lessons to the agent's memory. Use when the user says "run a retro", "retro this", "post-mortem", "lessons learned", "what went wrong" or "what went well on this project", or asks to review how a work process or coding session went, including after a bugfix, report, automation or process-redesign project. Run it only on request, or when the user has asked for automatic retros after each project. Not for reviewing code or documents ("review this code"). The user never drafts the retro.
+description: Run a project retro on request: report evidenced patterns, write a retro doc with a chart, save only confirmed lessons. Triggers: run a retro, post-mortem, lessons learned, what went wrong.
 ---
 
 # Agent Retro

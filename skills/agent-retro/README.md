@@ -8,7 +8,7 @@ This README is for people. Agents never load it; the skill itself is `SKILL.md` 
 
 **1. Any AI chat (ChatGPT, Gemini, Claude, Copilot, Muse): use the prompt.** Open [`prompts/short-prompt.md`](prompts/short-prompt.md), copy it, and paste it into the chat after a project. Nothing to install.
 
-**2. Claude with skills: use the skill file.** Download [`download/agent-retro.skill`](download/agent-retro.skill) and upload it in Claude under Settings, then Skills (if your plan allows uploads). After that, say **"run a retro"** when a project is done.
+**2. Claude with skills: use the skill file.** Download [`download/agent-retro.zip`](download/agent-retro.zip) and upload it in Claude under Customize, then Skills (if your plan allows uploads). After that, say **"run a retro"** when a project is done.
 
 That's all you need. The `skill/` folder is the same skill as readable text, for anyone who wants to check what's in it first. There's one optional script inside, `retro_tools.py`, that draws the chart and checks the document. It uses no network. The skill works without it.
 
@@ -42,7 +42,7 @@ The retro page is meant to be shared. Skim it before you post it.
     skill/agent-retro/references/       counting rules, doc template, memory-file rules, fallbacks
     skill/agent-retro/scripts/          optional helper: chart, html, check
     prompts/                            short and full paste-in prompts
-    download/                           agent-retro.skill (for uploading to Claude.ai)
+    download/                           agent-retro.zip (for uploading to Claude.ai)
     TEST-REPORT.md                      what was tested, and what was not
 
 ## Feedback
